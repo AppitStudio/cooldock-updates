@@ -3,6 +3,59 @@
     <channel>
         <title>CoolDock</title>
         <item>
+            <title>2.2.6-beta.5</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Wed, 02 Dec 2026 14:26:17 +0200</pubDate>
+            <sparkle:version>84</sparkle:version>
+            <sparkle:shortVersionString>2.2.6-beta.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/cooldock-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                <h2>CoolDock 2.2.6 (Beta 5) - Indicator Styles, Hover Cards &amp; Smarter Folders! 🎨📂</h2>
+
+                <h3>🆕 New In Beta 5</h3>
+                <ul>
+                    <li><strong>Running indicator styles:</strong> Pick a Dot, Line, Glow or no indicator, choose its color, and give the frontmost app its own style!</li>
+                    <li><strong>Hover cards:</strong> Rest on the Weather, Calendar or Claude Plan Usage widget to see more detail!</li>
+                    <li><strong>Open folders on hover:</strong> A folder's Stack or gallery opens while the pointer rests on it, and folders can open in another file manager such as Bloom!</li>
+                    <li><strong>Folder Stacks:</strong> Sort by name or date added or created, keep folders first, or group by kind. Right-click a folder and choose Subfolders to jump into any folder inside it!</li>
+                    <li><strong>Names under icons:</strong> Show a name below a folder's icon, or always show names for every app and folder!</li>
+                    <li><strong>Running Apps folder:</strong> Opens as a Stack sized to your apps, and on hover. A new Excluded Apps list keeps chosen apps out of the running section!</li>
+                    <li><strong>Sort Apps A–Z:</strong> Sort the apps and folders on your dock alphabetically in one go!</li>
+                    <li><strong>Compact widgets:</strong> Today, Next Event, Claude Plan Usage and Bluetooth Battery can be one icon wide!</li>
+                    <li><strong>Shortcut widget:</strong> Run a shortcut from Apple's Shortcuts app with one click!</li>
+                    <li><strong>Screenshot Capture:</strong> Choose to save, copy to the clipboard, or both after a capture!</li>
+                    <li><strong>Window previews:</strong> Minimized windows show their picture, and you can restore them right from the card!</li>
+                    <li><strong>Ice Shatter and Paper Burn:</strong> Two new window effects to pick from!</li>
+                </ul>
+
+                <h3>🛠️ Fixed In Beta 5</h3>
+                <ul>
+                    <li><strong>Windows stop shrinking:</strong> With Reveal at Screen Edge, the dock never reserves space, so maximized windows no longer shrink on every reveal. macOS tiling no longer leaves a window under the dock!</li>
+                    <li><strong>Touch screens:</strong> A tap on the dock works even when the pointer is somewhere else!</li>
+                    <li><strong>Open Claude:</strong> Opens the Claude app, and Claude usage widgets refresh without reloading or getting stuck on "refreshing"!</li>
+                    <li><strong>Folder galleries:</strong> Close on any click outside, let you type without switching to CoolDock, and open apps instead of browsing into them!</li>
+                    <li><strong>Window previews:</strong> Windows you just closed no longer show a card, and one stray Screen Recording answer no longer wipes every picture!</li>
+                    <li><strong>Mission Control:</strong> CoolDock steps aside even with a zoomed window on screen!</li>
+                    <li><strong>Bluetooth Battery widget:</strong> One device takes one cell, and the width is kept across launches!</li>
+                    <li><strong>AI requests:</strong> The approval window names the profile, widget or to-do, and Allow Once lasts five minutes from your click!</li>
+                    <li><strong>Applications gallery:</strong> Reopens on the last tab you picked!</li>
+                </ul>
+
+                <h3>🧪 What To Test In Beta 5</h3>
+                <ul>
+                    <li>Try each running indicator style, a color, and a frontmost-app style.</li>
+                    <li>Rest on Weather, Calendar and Claude Plan Usage: a hover card appears.</li>
+                    <li>Turn on Open folders on hover and Sort By in a Folder Stack.</li>
+                    <li>Maximize a window with Reveal at Screen Edge: it doesn't shrink when the dock appears.</li>
+                    <li>Beta 4 checks still hold: Minimize windows into CoolDock shows only the CoolDock effect on macOS 26 and 27.</li>
+                </ul>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/cooldock-updates/releases/download/v2.2.6-beta.5/CoolDock.dmg" length="49030768" type="application/octet-stream" sparkle:edSignature="LmTaRjt7UBSeC7oEgb6qsvReE3fhV84Vpo4yFYfniDr7qeMyarmxko5jnXbWcE/nIJLUnU21ome8ihB3WCzODw=="/>
+        </item>
+        <item>
             <title>2.2.6-beta.4</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Fri, 27 Nov 2026 21:51:27 +0200</pubDate>
