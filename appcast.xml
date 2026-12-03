@@ -3,6 +3,70 @@
     <channel>
         <title>CoolDock</title>
         <item>
+            <title>2.2.6-beta.6</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Thu, 03 Dec 2026 10:33:52 +0200</pubDate>
+            <sparkle:version>85</sparkle:version>
+            <sparkle:shortVersionString>2.2.6-beta.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/cooldock-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                        <h2>CoolDock 2.2.6 (Beta 6) - Clearer Indicators &amp; Hover Cards Where You Look! 🎨✨</h2>
+
+                        <h3>✨ Improved In Beta 6</h3>
+                        <ul>
+                            <li><strong>Running indicator on any dock:</strong> Automatic now matches your dock, so it's dark on light docks and light on dark ones, and every Dot and Line gets a thin outline that keeps it visible over any wallpaper!</li>
+                            <li><strong>Easier to see:</strong> Glow is much more visible, the Line is thicker, the Dot never gets too small, and the mark always sits just below the icon!</li>
+                        </ul>
+
+                        <h3>🛠️ Fixed In Beta 6</h3>
+                        <ul>
+                            <li><strong>Custom indicator color:</strong> Choosing Custom now opens the color picker right away, starting from a color you can actually see!</li>
+                            <li><strong>Hover cards:</strong> The Weather, Calendar and Claude Plan Usage cards open right next to the widget instead of in the middle of the screen!</li>
+                        </ul>
+
+                        <h3>🧪 What To Test In Beta 6</h3>
+                        <ul>
+                            <li>Running indicator on Automatic with a Light Glass or White dock: the mark is dark and easy to see.</li>
+                            <li>Try Dot, Line and Glow over a light and a dark wallpaper: each one stays visible and sits below the icon.</li>
+                            <li>Choose Custom in the indicator color: the color picker opens with a visible color.</li>
+                            <li>Rest on Weather, Calendar and Claude Plan Usage: the card opens next to the widget.</li>
+                        </ul>
+
+                        <h3>🆕 Also New In Beta 5</h3>
+                        <ul>
+                            <li><strong>Running indicator styles:</strong> Pick a Dot, Line, Glow or no indicator, choose its color, and give the frontmost app its own style!</li>
+                            <li><strong>Hover cards:</strong> Rest on the Weather, Calendar or Claude Plan Usage widget to see more detail!</li>
+                            <li><strong>Open folders on hover:</strong> A folder's Stack or gallery opens while the pointer rests on it, and folders can open in another file manager such as Bloom!</li>
+                            <li><strong>Folder Stacks:</strong> Sort by name or date added or created, keep folders first, or group by kind. Right-click a folder and choose Subfolders to jump into any folder inside it!</li>
+                            <li><strong>Names under icons:</strong> Show a name below a folder's icon, or always show names for every app and folder!</li>
+                            <li><strong>Running Apps folder:</strong> Opens as a Stack sized to your apps, and on hover. A new Excluded Apps list keeps chosen apps out of the running section!</li>
+                            <li><strong>Sort Apps A–Z:</strong> Sort the apps and folders on your dock alphabetically in one go!</li>
+                            <li><strong>Compact widgets:</strong> Today, Next Event, Claude Plan Usage and Bluetooth Battery can be one icon wide!</li>
+                            <li><strong>Shortcut widget:</strong> Run a shortcut from Apple's Shortcuts app with one click!</li>
+                            <li><strong>Screenshot Capture:</strong> Choose to save, copy to the clipboard, or both after a capture!</li>
+                            <li><strong>Window previews:</strong> Minimized windows show their picture, and you can restore them right from the card!</li>
+                            <li><strong>Ice Shatter and Paper Burn:</strong> Two new window effects to pick from!</li>
+                        </ul>
+
+                        <h3>🛠️ Also Fixed In Beta 5</h3>
+                        <ul>
+                            <li><strong>Windows stop shrinking:</strong> With Reveal at Screen Edge, the dock never reserves space, so maximized windows no longer shrink on every reveal. macOS tiling no longer leaves a window under the dock!</li>
+                            <li><strong>Touch screens:</strong> A tap on the dock works even when the pointer is somewhere else!</li>
+                            <li><strong>Open Claude:</strong> Opens the Claude app, and Claude usage widgets refresh without reloading or getting stuck on "refreshing"!</li>
+                            <li><strong>Folder galleries:</strong> Close on any click outside, let you type without switching to CoolDock, and open apps instead of browsing into them!</li>
+                            <li><strong>Window previews:</strong> Windows you just closed no longer show a card, and one stray Screen Recording answer no longer wipes every picture!</li>
+                            <li><strong>Mission Control:</strong> CoolDock steps aside even with a zoomed window on screen!</li>
+                            <li><strong>Bluetooth Battery widget:</strong> One device takes one cell, and the width is kept across launches!</li>
+                            <li><strong>AI requests:</strong> The approval window names the profile, widget or to-do, and Allow Once lasts five minutes from your click!</li>
+                            <li><strong>Applications gallery:</strong> Reopens on the last tab you picked!</li>
+                        </ul>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/cooldock-updates/releases/download/v2.2.6-beta.6/CoolDock.dmg" length="49038337" type="application/octet-stream" sparkle:edSignature="hI250Sm+L7hn1HzCguYYpqzlGXnoCola8fif5MaZf19uhFzUTcMW6logHv+ly3S80JkqySLHUHxb7w/9qEbnDw=="/>
+        </item>
+        <item>
             <title>2.2.6-beta.5</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Wed, 02 Dec 2026 14:26:17 +0200</pubDate>
