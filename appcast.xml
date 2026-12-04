@@ -3,6 +3,93 @@
     <channel>
         <title>CoolDock</title>
         <item>
+            <title>2.2.6-beta.8</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Fri, 04 Dec 2026 22:16:57 +0200</pubDate>
+            <sparkle:version>88</sparkle:version>
+            <sparkle:shortVersionString>2.2.6-beta.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/cooldock-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                                <h2>CoolDock 2.2.6 (Beta 8) - Window Effects That Play Nice! 🎬🤝</h2>
+
+                                <h3>🛠️ Fixed In Beta 8</h3>
+                                <ul>
+                                    <li><strong>Close effects with the macOS Dock showing:</strong> With Reveal at the Bottom, Reveal on Top, Floating, Dock on the Side or Fixed, closing a window played no effect. Now it does!</li>
+                                </ul>
+
+                                <h3>✨ Improved In Beta 8</h3>
+                                <ul>
+                                    <li><strong>Works alongside Kapoof:</strong> CoolDock, Kapoof and ExtraDock take turns, so a window never gets two effects at once. When Kapoof plays an effect you turned on there, CoolDock waits and says so in Settings › Dock › Window Effects, then picks up again when Kapoof stops. A new link there opens Kapoof for more animations!</li>
+                                    <li><strong>Glow on light docks:</strong> The Glow running indicator is stronger and wider on a light dock, so it's easy to spot!</li>
+                                    <li><strong>Wallpaper gallery:</strong> The Wallpaper widget's gallery now comes from Appit Studio's own servers, with ready-made thumbnails for all 227 wallpapers!</li>
+                                </ul>
+
+                                <h3>🧪 What To Test In Beta 8</h3>
+                                <ul>
+                                    <li>Pick a layout that shows the macOS Dock (for example Reveal at the Bottom), turn on a close effect and close a window: the effect plays.</li>
+                                    <li>With Kapoof running and its close or minimize effect on, use the same effect: only one plays, and CoolDock's Window Effects section says it is waiting. Quit Kapoof: CoolDock's effect comes back on its own.</li>
+                                    <li>Try Glow on a light dock: easy to see.</li>
+                                    <li>Open the Wallpaper widget's gallery: thumbnails load, and applying a wallpaper works.</li>
+                                </ul>
+
+                                                        <h3>🆕 Also New In Beta 7</h3>
+                                <ul>
+                                    <li><strong>Describe a Change:</strong> On macOS 26 with Apple Intelligence, type what you want in the Settings search field, like "hide the dock when I'm not using it". CoolDock shows the settings it would change, and nothing changes until you click Apply. Undo puts everything back. It runs fully on your Mac!</li>
+                                    <li><strong>Sort running apps A–Z:</strong> Turn on Settings › Dock › Apps › Sort running apps A–Z and the apps you have open stay in alphabetical order, as tiles or inside the Running Apps folder. A newly opened app lands right in its place!</li>
+                                </ul>
+
+                                <h3>✨ Also Improved In Beta 7</h3>
+                                <ul>
+                                    <li><strong>Softer running indicators:</strong> Glow is now a soft halo in the indicator's own color, and Automatic Dots and Lines get a faint halo that keeps them visible on light and dark docks without a hard ring. The Line is slim again!</li>
+                                    <li><strong>A little space above the dock:</strong> Window previews, widget hover cards and app names now float 8 pt above the dock, like macOS!</li>
+                                    <li><strong>Profile switcher:</strong> Steps aside while a widget hover card is open, so the card never covers it!</li>
+                                    <li><strong>Faster Settings:</strong> Switching between Settings sections is instant!</li>
+                                    <li><strong>Lighter on your battery:</strong> The Microphone and App Volume widgets let go of audio when idle, and CoolDock checks your windows less often!</li>
+                                </ul>
+
+                                <h3>🛠️ Also In Beta 6</h3>
+                                <ul>
+                                    <li><strong>Running indicator on any dock:</strong> Automatic matches your dock, so it's dark on light docks and light on dark ones!</li>
+                                    <li><strong>Custom indicator color:</strong> Choosing Custom opens the color picker right away, starting from a color you can actually see!</li>
+                                    <li><strong>Hover cards:</strong> The Weather, Calendar and Claude Plan Usage cards open right next to the widget instead of in the middle of the screen!</li>
+                                </ul>
+
+                                <h3>🆕 Also New In Beta 5</h3>
+                                <ul>
+                                    <li><strong>Running indicator styles:</strong> Pick a Dot, Line, Glow or no indicator, choose its color, and give the frontmost app its own style!</li>
+                                    <li><strong>Hover cards:</strong> Rest on the Weather, Calendar or Claude Plan Usage widget to see more detail!</li>
+                                    <li><strong>Open folders on hover:</strong> A folder's Stack or gallery opens while the pointer rests on it, and folders can open in another file manager such as Bloom!</li>
+                                    <li><strong>Folder Stacks:</strong> Sort by name or date added or created, keep folders first, or group by kind. Right-click a folder and choose Subfolders to jump into any folder inside it!</li>
+                                    <li><strong>Names under icons:</strong> Show a name below a folder's icon, or always show names for every app and folder!</li>
+                                    <li><strong>Running Apps folder:</strong> Opens as a Stack sized to your apps, and on hover. A new Excluded Apps list keeps chosen apps out of the running section!</li>
+                                    <li><strong>Sort Apps A–Z:</strong> Sort the apps and folders on your dock alphabetically in one go!</li>
+                                    <li><strong>Compact widgets:</strong> Today, Next Event, Claude Plan Usage and Bluetooth Battery can be one icon wide!</li>
+                                    <li><strong>Shortcut widget:</strong> Run a shortcut from Apple's Shortcuts app with one click!</li>
+                                    <li><strong>Screenshot Capture:</strong> Choose to save, copy to the clipboard, or both after a capture!</li>
+                                    <li><strong>Window previews:</strong> Minimized windows show their picture, and you can restore them right from the card!</li>
+                                    <li><strong>Ice Shatter and Paper Burn:</strong> Two new window effects to pick from!</li>
+                                </ul>
+
+                                <h3>🛠️ Also Fixed In Beta 5</h3>
+                                <ul>
+                                    <li><strong>Windows stop shrinking:</strong> With Reveal at Screen Edge, the dock never reserves space, so maximized windows no longer shrink on every reveal. macOS tiling no longer leaves a window under the dock!</li>
+                                    <li><strong>Touch screens:</strong> A tap on the dock works even when the pointer is somewhere else!</li>
+                                    <li><strong>Open Claude:</strong> Opens the Claude app, and Claude usage widgets refresh without reloading or getting stuck on "refreshing"!</li>
+                                    <li><strong>Folder galleries:</strong> Close on any click outside, let you type without switching to CoolDock, and open apps instead of browsing into them!</li>
+                                    <li><strong>Window previews:</strong> Windows you just closed no longer show a card, and one stray Screen Recording answer no longer wipes every picture!</li>
+                                    <li><strong>Mission Control:</strong> CoolDock steps aside even with a zoomed window on screen!</li>
+                                    <li><strong>Bluetooth Battery widget:</strong> One device takes one cell, and the width is kept across launches!</li>
+                                    <li><strong>AI requests:</strong> The approval window names the profile, widget or to-do, and Allow Once lasts five minutes from your click!</li>
+                                    <li><strong>Applications gallery:</strong> Reopens on the last tab you picked!</li>
+                                </ul>
+
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/cooldock-updates/releases/download/v2.2.6-beta.8/CoolDock.dmg" length="49305850" type="application/octet-stream" sparkle:edSignature="Hivw3MaG47fwS42K+vdY9eBqbPS0iIjaOIJ0+USSsE4zsvhCHf8FdHNLAUMLYJWZdkeL+SwpB9Eh6RNfKqXlDg=="/>
+        </item>
+        <item>
             <title>2.2.6-beta.7</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Thu, 03 Dec 2026 23:18:23 +0200</pubDate>
