@@ -1,33 +1,34 @@
-VERSION: 2.2.5
+VERSION: 2.2.6
 DETAILS:
 
-new: Settings Search - A search field at the top of the Settings sidebar finds any setting. Pick a result and CoolDock opens that page and highlights the setting - Return opens the first result
-new: Dock Style - Settings > Appearance > Dock Style is now two simple choices: Glass, Solid or Transparent, then Clear, Light, Dark or Automatic. Automatic follows your Mac's Light/Dark appearance as it changes
-new: Profiles Follow Your Focus Both Ways - CoolDock's Focus filter already switches to the profile you picked when a Focus turns on. Turn on Settings > Profiles > Switch from Other Apps > Switch Back When Focus Ends and CoolDock also goes back to your earlier profile when the Focus turns off - unless you picked another profile yourself in the meantime. The new Open Focus Settings… button takes you straight to System Settings > Focus
-new: GPU Widget - A GPU ring next to CPU and RAM in the System widgets - click it to open Activity Monitor
-new: Bluetooth Battery Widget - Battery levels of your connected keyboards, mice, headphones and other Bluetooth accessories, with a charging bolt when the accessory reports it. Right-click > Configure Bluetooth Battery… to choose what it shows
-new: On A Call Widget - Shows the app you're on a call in (FaceTime, Zoom, Teams, Slack, Discord, WhatsApp, a Google Meet tab and more) and how long the call has run. Click it to bring that app forward, or right-click > "Show while on a call" to hide it between calls. Needs macOS 14.2 or later
-new: Now Playing With Several Players - When Music, Spotify and a YouTube tab play at once, Expanded Now Playing shows a row per player with its own play/pause (and a volume slider where CoolDock can control that app). Mini and Bar show a count badge - click it for the next player - and a "Show Player" menu
-new: Folders As A Stack - Right-click a Folder or App Folder tile > Open As > Stack opens a compact grid right at the tile, like a macOS Dock stack. Panel stays the default
-new: Network Folders - Folders on a network share remember the share. Clicking one reconnects it (using your Keychain or the macOS Connect prompt), and the gallery offers Reconnect instead of looking empty while the share is away. You can also drag folders from Finder onto the dock to add them
-new: Open In Finder - A new button in the folder gallery opens the folder you are browsing, including subfolders
-new: Drag A File Onto A Running App - Hold a dragged file over the app's icon for a moment and the app comes forward, just like the macOS Dock, so you can drop into its windows
-new: macOS Dock On The Side Layout - A new card in Settings > Layout puts CoolDock at the bottom and the macOS Dock on the left side. Your own Dock position and size come back when you pick another layout or quit
-new: Move The macOS Dock To The Side - Opt-in in Settings > Layout > macOS Dock (shown while Hide macOS Dock is on), with a "Move to the Side" suggestion when the macOS Dock shares the bottom edge with CoolDock. It keeps the hidden macOS Dock out of Mission Control
-new: Shift-Click Brings An App To This Screen - Shift-click an app icon to move its front window to the display you clicked on
-new: Lock Position - Keep a Floating dock exactly where it is: Settings > Layout > Placement, or right-click the dock > Lock Position
-new: Bottom Distance - Now goes up to 64 pt, with a new "Measure From" option (Screen Edge or Usable Area) so CoolDock can line up exactly with ExtraDock
-new: Applications Gallery Can Open On Favorites - Right-click the Applications tile > Open On > Favorites
-new: World Clock - Shows AM/PM in 12-hour time, a sun or moon for day and night in each city, and has a new Time format option (System, 12-hour, 24-hour)
-improved: Much Lower CPU Use For Live Charts - System, CPU, RAM, Network and Temperature charts animate more efficiently, stop sampling while the dock is hidden or your Mac is locked or asleep, and their numbers settle down on a busy Mac. The CPU, RAM and GPU rings only roll their number on jumps of 5 points or more
-improved: AI Requests Never Get Stuck - When an AI assistant asks to change your dock through CoolDock's AI connection, the confirmation opens in its own "CoolDock AI Request" window that comes to the front on the Space you're on. A request you don't answer expires after 5 minutes and the next one shows up right away
-improved: Clearer Window Previews - With more than one profile, the profile switcher tucks away while a window preview is open and comes back after it closes
-improved: Galleries Load As You Scroll - App Folder and file galleries (Finder folders, Recent Files, Finder search) load more as you scroll - no more Load More button
-improved: Faster Settings - Settings > Privacy opens faster
-improved: Lighter In The Background - A dock with nothing showing uses less CPU
-improved: TikTok Widget - Shows the exact follower count for large accounts
-bug fix: No More Pauses On App Switch - On some Macs the dock paused briefly every time you switched apps. That's gone
-bug fix: macOS Dock Stays Hidden After A Restart - If the macOS Dock came back on screen after a restart even though Hide macOS Dock is on, CoolDock now notices and hides it again
-bug fix: Trash Icon Updates Right Away - After you empty the Trash, the Trash icon turns empty within seconds - even for items you deleted from iCloud Drive and even without Full Disk Access
-bug fix: Shift-Click Stays On Your Space - Shift-clicking an app whose window is on another Space no longer switches you to that Space. CoolDock beeps and leaves you where you are
-bug fix: Complete Diagnostics - Exported diagnostics no longer hide newer log lines as "message omitted"
+new: Window Effects - Pick how windows leave the screen: Fly to Dock, Fade, Shatter, Explode, Black Hole, Ice Shatter or Paper Burn. Minimize effects work with the Replace layouts, and close effects work with every layout. Effects show a picture of the window, so CoolDock tells you before it needs Screen Recording, and you can also use them without pictures
+new: Minimize Windows into CoolDock - With a Replace layout, turn on Settings > Dock > Window Effects > Minimize Windows into CoolDock and a minimized window flies straight into its app's icon on your dock. Click the icon and it flies back out. Works on every display, macOS 27 included
+new: Works Alongside Kapoof - CoolDock, Kapoof and ExtraDock take turns, so a window never gets two effects at once. When Kapoof plays an effect, CoolDock waits and says so in Window Effects, then picks up again when Kapoof stops
+new: Describe a Change - On macOS 26 with Apple Intelligence, type what you want in the Settings search field, like "hide the dock when I'm not using it". CoolDock shows the settings it would change, and nothing changes until you click Apply. Undo puts everything back. It runs fully on your Mac
+new: Running Indicator Styles - Pick a Dot, Line, Glow or no indicator, choose its color, and give the frontmost app its own style. Automatic matches your dock, dark on light docks and light on dark ones
+new: Hover Cards - Rest on the Weather, Calendar or Claude Plan Usage widget to see more detail, right next to the widget
+new: Open Folders On Hover - A folder's Stack or gallery opens while the pointer rests on it, and folders can open in another file manager such as Bloom
+new: Folder Stacks - Sort by name, date added or date created, keep folders first, or group by kind. Right-click a folder and choose Subfolders to jump into any folder inside it
+new: Sort Apps A–Z - Sort the apps and folders on your dock alphabetically in one go, or turn on Settings > Dock > Apps > Sort running apps A–Z to keep the apps you have open in alphabetical order
+new: Running Apps Folder - Opens as a Stack sized to your apps, and on hover. A new Excluded Apps list keeps chosen apps out of the running section
+new: Names Under Icons - Show a name below a folder's icon, or always show names for every app and folder
+new: Compact Widgets - Today, Next Event, Claude Plan Usage and Bluetooth Battery can be one icon wide
+new: Shortcut Widget - Run a shortcut from Apple's Shortcuts app with one click
+new: Screenshot Capture - Choose to save, copy to the clipboard, or both after a capture
+new: Window Previews - Minimized windows show their picture, and you can restore them right from the card
+new: Wallpaper Gallery - The Wallpaper widget's gallery now comes from Appit Studio's own servers, with ready-made thumbnails for all 227 wallpapers
+improved: Softer Running Indicators - Glow is a soft halo in the indicator's own color and stands out on light docks too, and Automatic Dots and Lines stay visible on any dock without a hard ring
+improved: A Little Space Above The Dock - Window previews, widget hover cards and app names float 8 pt above the dock, like macOS
+improved: Profile Switcher - Steps aside while a widget hover card is open, so the card never covers it
+improved: Faster Settings - Switching between Settings sections is instant
+improved: Lighter On Your Battery - The Microphone and App Volume widgets let go of audio when idle, and CoolDock checks your windows less often
+improved: Smooth Wallpaper Changes - Applying a wallpaper no longer makes CoolDock pause for a moment
+bug fix: Windows Stop Shrinking - With Reveal at Screen Edge, the dock never reserves space, so maximized windows no longer shrink on every reveal. macOS tiling no longer leaves a window under the dock
+bug fix: Touch Screens - A tap on the dock works even when the pointer is somewhere else
+bug fix: Open Claude - Opens the Claude app, and Claude usage widgets refresh without reloading or getting stuck on "refreshing"
+bug fix: Folder Galleries - Close on any click outside, let you type without switching to CoolDock, and open apps instead of browsing into them
+bug fix: Window Previews - Windows you just closed no longer show a card, and one stray Screen Recording answer no longer wipes every picture
+bug fix: Mission Control - CoolDock steps aside even with a zoomed window on screen
+bug fix: Bluetooth Battery Widget - One device takes one cell, and the width is kept across launches
+bug fix: AI Requests - The approval window names the profile, widget or to-do, and Allow Once lasts five minutes from your click
+bug fix: Applications Gallery - Reopens on the last tab you picked
