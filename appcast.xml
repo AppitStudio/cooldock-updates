@@ -3,6 +3,53 @@
     <channel>
         <title>CoolDock</title>
         <item>
+            <title>2.2.7-beta.2</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Thu, 10 Dec 2026 21:38:11 +0200</pubDate>
+            <sparkle:version>92</sparkle:version>
+            <sparkle:shortVersionString>2.2.7-beta.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/cooldock-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                <h2>CoolDock 2.2.7 (Beta 2) - Your Own Data on the Dock! 📊✨</h2>
+                        <h3>✨ New In Beta 2</h3>
+                        <ul>
+                        <li><strong>Custom Data widget:</strong> Put any number or status on your dock: an energy price, an AI usage count, your NAS status. Read it from a web address or JSON API, a shell, Python, Node or AppleScript script, or a file another app keeps up to date. Pick the value you want from the result, then style it as text or icon and text with dozens of themes. Passwords and tokens stay in your Keychain, and a widget that comes from another Mac or a backup asks you to review what it reads before it runs!</li>
+                        <li><strong>Pixel Dissolve window effect:</strong> Pick it in Settings › Dock › Window Effects for closing or minimizing windows. The window breaks into little squares in its own colors that drift up and to the right!</li>
+                        </ul>
+                        <h3>✨ New In Beta 1</h3>
+                        <ul>
+                        <li><strong>Six new languages:</strong> CoolDock now speaks German, Spanish, Japanese, Dutch, Hungarian and Chinese (Simplified), widgets included. It follows your Mac's language, or pick one just for CoolDock in System Settings › General › Language &amp; Region › Applications!</li>
+                        <li><strong>3D Cube hover effect:</strong> Hover Effect is now one picker: None, Magnify or 3D Cube. With 3D Cube, app, folder and Trash tiles turn once like a cube when your pointer reaches them!</li>
+                        <li><strong>Profiles that follow your screens:</strong> A profile can keep its own layout and screens, and CoolDock can switch profiles by itself when you connect or disconnect a display!</li>
+                        <li><strong>Next to the macOS Dock:</strong> When the macOS Dock auto-hides, CoolDock can reveal and hide together with it!</li>
+                        <li><strong>Trash gallery:</strong> Put Back, Get Info and Delete Immediately… right in the gallery. Tick several items to act on all of them at once, press Space for Quick Look, and pick an Icon Size (Applications gallery too)!</li>
+                        <li><strong>Add several apps at once:</strong> Drop a handful of apps from Finder onto the dock and they all get added!</li>
+                        <li><strong>Glow strength:</strong> The Glow running indicator follows the icon's shape, shines in your accent color on a light dock, and has a Subtle, Standard or Strong setting!</li>
+                        <li><strong>Quicker settings from widgets:</strong> Clock widgets offer Date &amp; Time Settings, and Battery widgets open their System Settings pane!</li>
+                        <li><strong>Bluetooth Battery widget:</strong> Mice and keyboards on a 2.4 GHz receiver (Logitech Bolt and Unifying, Keychron Ultra-Link) show their battery too!</li>
+                        <li><strong>Grok Usage widget:</strong> A new Compact size, one dock icon wide!</li>
+                        <li><strong>AI assistants:</strong> Profile exports made through CoolDock's AI connection can go to a folder you choose!</li>
+                        </ul>
+                        <h3>🛠️ Fixed In Beta 1</h3>
+                        <ul>
+                        <li><strong>Hide macOS Dock:</strong> If macOS fails to restart its Dock, CoolDock tries again, so the macOS Dock can't stay visible behind CoolDock!</li>
+                        <li><strong>Docks that fit every screen:</strong> Adapt Size fits each display on its own. A bar that's still too long scrolls with your mouse wheel and fades at the cut edge!</li>
+                        <li><strong>Dragging files into folders:</strong> Files dropped on a folder tile, Stack or panel go into that folder the way Finder does it, and items dragged out of a folder move with Move to Trash… available!</li>
+                        <li><strong>Smoother profile switches:</strong> Switching profiles draws the dock once and crossfades without a stutter!</li>
+                        <li><strong>First hover:</strong> The first tooltip after launch shows right away, without a hitch!</li>
+                        <li><strong>Turning Bluetooth off:</strong> Quick Toggles asks before turning Bluetooth off, so a stray click can't disconnect your Bluetooth keyboard and mouse!</li>
+                        <li><strong>Liquid Glass Clear on macOS 27:</strong> Clear draws clear glass instead of a dark slab!</li>
+                        <li><strong>Open folders on hover:</strong> The setting dims when Open Folders in Finder leaves it nothing to open!</li>
+                        </ul>
+                        <h3>📦 Also includes everything in 2.2.6</h3>
+
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/cooldock-updates/releases/download/v2.2.7-beta.2/CoolDock.dmg" length="53496426" type="application/octet-stream" sparkle:edSignature="pkZmqlVh8/laxv97tLGCaaiXrvhgdLz1rfeqao392Q2I0eCo6lRxNPJydZt7G7yBnKBBpVxuO4AqEhfiTmA0Dg=="/>
+        </item>
+        <item>
             <title>2.2.7-beta.1</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Wed, 09 Dec 2026 08:38:28 +0200</pubDate>
