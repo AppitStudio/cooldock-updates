@@ -3,6 +3,55 @@
     <channel>
         <title>CoolDock</title>
         <item>
+            <title>2.2.8-beta.2</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sun, 20 Dec 2026 21:54:28 +0200</pubDate>
+            <sparkle:version>98</sparkle:version>
+            <sparkle:shortVersionString>2.2.8-beta.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/cooldock-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                                <h2>CoolDock 2.2.8 Beta 2 - Text Color, Dock Padding &amp; Assign To! 🎨📐</h2>
+                                <h3>✨ New In Beta 2</h3>
+                                <ul>
+                                <li><strong>Text Color:</strong> White names and widget text no longer get lost over light windows or a light wallpaper. Settings › Appearance › Text Color offers Automatic, White, Black or Custom for the names under icons and the text of widgets on the dock!</li>
+                                <li><strong>Dock Padding:</strong> Settings › Appearance › Dock Padding, right after Widget Spacing, sets the space above and below your icons and widgets. Turn it down for a slimmer dock without smaller icons!</li>
+                                <li><strong>Assign To:</strong> Right-click a running app and choose Options › Assign To to open it on All Desktops, This Desktop or None, just like in the macOS Dock. It shows when your display has two or more desktops!</li>
+                                <li><strong>Hide line between pinned and running apps:</strong> For a dock that looks like the macOS Dock, turn it on in Settings › Dock › Apps, under Sort running apps A–Z. Separators you placed yourself stay!</li>
+                                </ul>
+                                <h3>🛠️ Fixed In Beta 2</h3>
+                                <ul>
+                                <li><strong>Faster widget picker:</strong> The widget picker opens right away. In some languages, like Hungarian, it took 6 to 8 seconds. Settings search is quicker too!</li>
+                                </ul>
+                                <h3>✨ New In Beta 1</h3>
+                                <ul>
+                                <li><strong>Start and Show Desktop widgets:</strong> Start opens a Start menu with your pinned apps, every app from A to Z with search, recent files, folders, Lock and Sleep. Show Desktop hides every app so you can see your desktop, and the next click brings them back. Find both in the widget picker's Apps section!</li>
+                                <li><strong>Icon packs:</strong> In Settings › Appearance › App Icons, choose Import Icon Folder… and pick a folder of icons named after your apps. You review the matches before anything changes, and Reset All App Icons… brings the originals back!</li>
+                                <li><strong>Open With:</strong> Right-click a file in a folder Panel, a Stack, the File Shelf or Screenshots and choose Open With to pick the app, just like in Finder!</li>
+                                <li><strong>Bluetooth Battery hover card:</strong> With Show details on hover on, hover the Bluetooth Battery widget to see each device's battery, AirPods left, right and case, a bolt while charging and a red reading when it runs low!</li>
+                                <li><strong>Volume with one player:</strong> The large Now Playing widget shows its volume slider even when only one app is playing!</li>
+                                <li><strong>CoolDock in full-screen apps:</strong> When CoolDock hides the macOS Dock, Settings › Layout › macOS Dock offers Use CoolDock in Full-Screen Apps. One click moves the hidden macOS Dock to the side and brings CoolDock up at the screen edge in full-screen apps!</li>
+                                <li><strong>Second copies of an app:</strong> A second copy of a running app, like a second account of the same app, gets its own icon, just like in the macOS Dock!</li>
+                                </ul>
+                                <h3>🛠️ Fixed In Beta 1</h3>
+                                <ul>
+                                <li><strong>Reserve Dock Space with several displays:</strong> A full-screen app on one display no longer turns Reserve Dock Space off on your other displays, so windows there stay clear of the dock!</li>
+                                <li><strong>Hide During Fullscreen:</strong> No more warning that it needs Accessibility. CoolDock detects full-screen apps without it!</li>
+                                <li><strong>Smoother hover cards:</strong> Widget hover cards open without a hitch, the first one after launch too!</li>
+                                <li><strong>Music and Spotify volume:</strong> App Volume no longer turns Music or Spotify up to 100%!</li>
+                                <li><strong>Top Apps CPU:</strong> Top Apps now shows real CPU use. Before, busy apps showed far too little on Macs with Apple silicon!</li>
+                                <li><strong>Subfolders menu:</strong> Subfolders stays in a folder's right-click menu while the menu is open!</li>
+                                <li><strong>Bluetooth Battery diagnostics:</strong> When a device shows a dash instead of its battery, Export Diagnostics now tells us what each battery source reported (no device names), so we can find out why!</li>
+                                <li><strong>Dutch:</strong> Clearer Dutch wording for profiles, Hover Effect and profile exports!</li>
+                                </ul>
+                                <h3>📦 Also includes everything in 2.2.7</h3>
+
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/cooldock-updates/releases/download/v2.2.8-beta.2/CoolDock.dmg" length="55370369" type="application/octet-stream" sparkle:edSignature="5k6VArEuvJZVvYjZ69JuH2AU5EWbpdCXFMnvt3D49OuuA2ZsPRlzIZ6tpQjFU3r2vK9s6XdpxnM1USP00yGvDA=="/>
+        </item>
+        <item>
             <title>2.2.8-beta.1</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Sun, 20 Dec 2026 12:37:58 +0200</pubDate>
