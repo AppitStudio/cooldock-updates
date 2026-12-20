@@ -3,6 +3,43 @@
     <channel>
         <title>CoolDock</title>
         <item>
+            <title>2.2.8-beta.1</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sun, 20 Dec 2026 12:37:58 +0200</pubDate>
+            <sparkle:version>97</sparkle:version>
+            <sparkle:shortVersionString>2.2.8-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/cooldock-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                        <h2>CoolDock 2.2.8 Beta 1 - Start Menu, Icon Packs &amp; Full-Screen Apps! 🪟🎨</h2>
+                        <h3>✨ New In Beta 1</h3>
+                        <ul>
+                        <li><strong>Start and Show Desktop widgets:</strong> Start opens a Start menu with your pinned apps, every app from A to Z with search, recent files, folders, Lock and Sleep. Show Desktop hides every app so you can see your desktop, and the next click brings them back. Find both in the widget picker's Apps section!</li>
+                        <li><strong>Icon packs:</strong> In Settings › Appearance › App Icons, choose Import Icon Folder… and pick a folder of icons named after your apps. You review the matches before anything changes, and Reset All App Icons… brings the originals back!</li>
+                        <li><strong>Open With:</strong> Right-click a file in a folder Panel, a Stack, the File Shelf or Screenshots and choose Open With to pick the app, just like in Finder!</li>
+                        <li><strong>Bluetooth Battery hover card:</strong> With Show details on hover on, hover the Bluetooth Battery widget to see each device's battery, AirPods left, right and case, a bolt while charging and a red reading when it runs low!</li>
+                        <li><strong>Volume with one player:</strong> The large Now Playing widget shows its volume slider even when only one app is playing!</li>
+                        <li><strong>CoolDock in full-screen apps:</strong> When CoolDock hides the macOS Dock, Settings › Layout › macOS Dock offers Use CoolDock in Full-Screen Apps. One click moves the hidden macOS Dock to the side and brings CoolDock up at the screen edge in full-screen apps!</li>
+                        <li><strong>Second copies of an app:</strong> A second copy of a running app, like a second account of the same app, gets its own icon, just like in the macOS Dock!</li>
+                        </ul>
+                        <h3>🛠️ Fixed In Beta 1</h3>
+                        <ul>
+                        <li><strong>Reserve Dock Space with several displays:</strong> A full-screen app on one display no longer turns Reserve Dock Space off on your other displays, so windows there stay clear of the dock!</li>
+                        <li><strong>Hide During Fullscreen:</strong> No more warning that it needs Accessibility. CoolDock detects full-screen apps without it!</li>
+                        <li><strong>Smoother hover cards:</strong> Widget hover cards open without a hitch, the first one after launch too!</li>
+                        <li><strong>Music and Spotify volume:</strong> App Volume no longer turns Music or Spotify up to 100%!</li>
+                        <li><strong>Top Apps CPU:</strong> Top Apps now shows real CPU use. Before, busy apps showed far too little on Macs with Apple silicon!</li>
+                        <li><strong>Subfolders menu:</strong> Subfolders stays in a folder's right-click menu while the menu is open!</li>
+                        <li><strong>Bluetooth Battery diagnostics:</strong> When a device shows a dash instead of its battery, Export Diagnostics now tells us what each battery source reported (no device names), so we can find out why!</li>
+                        <li><strong>Dutch:</strong> Clearer Dutch wording for profiles, Hover Effect and profile exports!</li>
+                        </ul>
+                        <h3>📦 Also includes everything in 2.2.7</h3>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/cooldock-updates/releases/download/v2.2.8-beta.1/CoolDock.dmg" length="55218196" type="application/octet-stream" sparkle:edSignature="TOy6XtAtu7+S+CVF0nkbpYxyyAD4O3oAWOKl7WVTmP2MIksXVc9APL8DNFny8gZv1VOj4Iw7iNvvi9pQVY+YDw=="/>
+        </item>
+        <item>
             <title>2.2.7</title>
             <pubDate>Sun, 13 Dec 2026 19:58:35 +0200</pubDate>
             <sparkle:version>96</sparkle:version>
