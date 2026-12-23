@@ -1,29 +1,23 @@
-VERSION: 2.2.7
+VERSION: 2.2.8
 DETAILS:
 
-new: CoolDock In Your Language - CoolDock now speaks German, Spanish, Japanese, Dutch, Hungarian and Chinese (Simplified), widgets included. It follows your Mac's language, or pick one just for CoolDock in System Settings › General › Language & Region › Applications
-new: Custom Data Widget - Put any number or status on your dock: an energy price, an AI usage count, your NAS status. Read it from a web address or JSON API, a shell, Python, Node or AppleScript script, or a file another app keeps up to date, then style it as text or icon and text with dozens of themes. Show a second value under the main one, see up to 8 more labeled values in the hover card, and open a web page or a file with a click. Passwords and tokens stay in your Keychain, and a widget that comes from another Mac or a backup asks you to review what it reads before it runs
-new: Now Playing Carousel - The large Now Playing widget shows one full player at a time, with cover, progress, play/pause, skip and volume. Scroll with your mouse wheel or swipe on your trackpad to move between players, or click the dots at the bottom
-new: Pixel Dissolve - A new window effect for closing or minimizing windows in Settings › Dock › Window Effects. The window breaks into little squares in its own colors that drift up and to the right
-new: 3D Cube Hover Effect - Hover Effect is now one picker: None, Magnify or 3D Cube. With 3D Cube, app, folder and Trash tiles turn once like a cube when your pointer reaches them
-new: Profiles That Follow Your Screens - A profile can keep its own layout and screens, and CoolDock can switch profiles by itself when you connect or disconnect a display
-new: Next To The macOS Dock - When the macOS Dock auto-hides, CoolDock can reveal and hide together with it
-new: Trash Gallery - Put Back, Get Info and Delete Immediately… right in the gallery. Tick several items to act on all of them, press Space for Quick Look, and pick an Icon Size (Applications gallery too)
-new: Add Several Apps At Once - Drop a handful of apps from Finder onto the dock
-new: Bluetooth Battery Widget - Mice and keyboards on a 2.4 GHz receiver (Logitech Bolt and Unifying, Keychron Ultra-Link) show their battery too
-new: Grok Usage Widget - A new Compact size, one dock icon wide
-new: AI Assistants - An assistant connected to CoolDock can set up Custom Data widgets for you, and anything that changes what a widget runs waits for you to press Allow and Save. Profile exports made through the assistant can go to a folder you choose
-improved: Quit Right Next To The Icon - Right-click an app and Hide and Quit are the items closest to its icon. On a top bar, Quit comes first, with Widgets and Settings at the end of the menu. Hold Option and Quit turns into Force Quit
-improved: Press Feedback - App, folder, Trash and Applications tiles darken while you hold the mouse button down, just like in the macOS Dock
-improved: Glow Strength - Glow follows the icon's shape, shines in your accent color on a light dock, and comes in Subtle, Standard or Strong
-improved: Quicker Settings From Widgets - Clock widgets offer Date & Time Settings, and Battery widgets open their System Settings pane
-improved: Smoother Profile Switches - Switching profiles draws the dock once and crossfades without a stutter
-improved: First Hover - The first tooltip after launch shows right away
-improved: Turning Bluetooth Off - Quick Toggles asks first, so a stray click can't disconnect your keyboard and mouse
-bug fix: Hide macOS Dock - If macOS fails to restart its Dock, CoolDock tries again, so the macOS Dock can't stay visible behind CoolDock
-bug fix: Docks That Fit Every Screen - Adapt Size fits each display on its own, and a bar that's still too long scrolls with the mouse wheel and fades at the cut edge
-bug fix: Dragging Files Into Folders - Files dropped on a folder tile, Stack or panel go into that folder the way Finder does it. Items dragged out of a folder move, and Move to Trash… is available
-bug fix: Now Playing With Several Players - A YouTube video playing in Chrome stays in Now Playing, volume slider included, when you click Music or start Spotify, and leaves a few seconds after it goes quiet
-bug fix: Safari Volume - The per-app volume slider in Now Playing works for Safari too
-bug fix: Liquid Glass Clear On macOS 27 - Clear glass instead of a dark slab
-bug fix: Open Folders On Hover - The setting dims when Open Folders in Finder leaves it nothing to open
+new: Start And Show Desktop Widgets - Start opens a Start menu with your pinned apps, every app from A to Z with search, recent files, folders, Lock and Sleep. Show Desktop hides every app so you can see your desktop, and the next click brings them back. Find both in the widget picker's Apps section
+new: Icon Packs - In Settings › Appearance › App Icons, choose Import Icon Folder… and pick a folder of icons named after your apps. You review the matches before anything changes, and Reset All App Icons… brings the originals back
+new: Text Color - White names and widget text no longer get lost over light windows or a light wallpaper. Settings › Appearance › Text Color offers Automatic, White, Black or Custom
+new: Dock Padding - Set the space above and below your icons and widgets in Settings › Appearance › Dock Padding. Turn it down for a slimmer dock without smaller icons
+new: Assign To - Right-click a running app and choose Options › Assign To to open it on All Desktops, This Desktop or None, just like in the macOS Dock. It shows when your display has two or more desktops
+new: CoolDock In Full-Screen Apps - When CoolDock hides the macOS Dock, Settings › Layout › macOS Dock offers Use CoolDock in Full-Screen Apps. One click moves the hidden macOS Dock to the side and brings CoolDock up at the screen edge in full-screen apps
+new: Open With - Right-click a file in a folder Panel, a Stack, the File Shelf or Screenshots and choose Open With to pick the app, just like in Finder
+new: Bluetooth Battery Hover Card - With Show details on hover on, hover the Bluetooth Battery widget to see each device's battery, AirPods left, right and case, a bolt while charging and a red reading when it runs low
+new: Hide The Line Before Running Apps - For a dock that looks like the macOS Dock, turn on Hide line between pinned and running apps in Settings › Dock › Apps. Separators you placed yourself stay
+improved: Faster Widget Picker - The widget picker opens right away. In some languages, like Hungarian, it took 6 to 8 seconds. Settings search is quicker too
+improved: Smoother Hover Cards - Widget hover cards open without a hitch, the first one after launch too
+improved: Volume With One Player - The large Now Playing widget shows its volume slider even when only one app is playing
+improved: Second Copies Of An App - A second copy of a running app, like a second account of the same app, gets its own icon, just like in the macOS Dock
+improved: Bluetooth Battery Diagnostics - When a device shows a dash instead of its battery, Export Diagnostics now tells us what each battery source reported (no device names), so we can find out why
+improved: Dutch - Clearer Dutch wording for profiles, Hover Effect and profile exports
+bug fix: Reserve Dock Space With Several Displays - A full-screen app on one display no longer turns Reserve Dock Space off on your other displays, so windows there stay clear of the dock
+bug fix: Hide During Fullscreen - No more warning that it needs Accessibility. CoolDock detects full-screen apps without it
+bug fix: Music And Spotify Volume - App Volume no longer turns Music or Spotify up to 100%
+bug fix: Top Apps CPU - Top Apps now shows real CPU use. Before, busy apps showed far too little on Macs with Apple silicon
+bug fix: Subfolders Menu - Subfolders stays in a folder's right-click menu while the menu is open

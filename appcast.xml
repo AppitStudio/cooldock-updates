@@ -3,6 +3,57 @@
     <channel>
         <title>CoolDock</title>
         <item>
+            <title>2.2.8</title>
+            <pubDate>Wed, 23 Dec 2026 22:32:30 +0200</pubDate>
+            <sparkle:version>99</sparkle:version>
+            <sparkle:shortVersionString>2.2.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/cooldock-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>CoolDock 2.2.8 - Start Menu, Icon Packs And Your Own Dock Look! 🪟🎨</h2>
+
+        <h3>🆕 What's New</h3>
+        <ul>
+            <li><strong>Start And Show Desktop Widgets:</strong> Start opens a Start menu with your pinned apps, every app from A to Z with search, recent files, folders, Lock and Sleep. Show Desktop hides every app so you can see your desktop, and the next click brings them back. Find both in the widget picker's Apps section!</li>
+            <li><strong>Icon Packs:</strong> In Settings › Appearance › App Icons, choose Import Icon Folder… and pick a folder of icons named after your apps. You review the matches before anything changes, and Reset All App Icons… brings the originals back!</li>
+            <li><strong>Text Color:</strong> White names and widget text no longer get lost over light windows or a light wallpaper. Settings › Appearance › Text Color offers Automatic, White, Black or Custom!</li>
+            <li><strong>Dock Padding:</strong> Set the space above and below your icons and widgets in Settings › Appearance › Dock Padding. Turn it down for a slimmer dock without smaller icons!</li>
+            <li><strong>Assign To:</strong> Right-click a running app and choose Options › Assign To to open it on All Desktops, This Desktop or None, just like in the macOS Dock. It shows when your display has two or more desktops!</li>
+            <li><strong>CoolDock In Full-Screen Apps:</strong> When CoolDock hides the macOS Dock, Settings › Layout › macOS Dock offers Use CoolDock in Full-Screen Apps. One click moves the hidden macOS Dock to the side and brings CoolDock up at the screen edge in full-screen apps!</li>
+            <li><strong>Open With:</strong> Right-click a file in a folder Panel, a Stack, the File Shelf or Screenshots and choose Open With to pick the app, just like in Finder!</li>
+            <li><strong>Bluetooth Battery Hover Card:</strong> With Show details on hover on, hover the Bluetooth Battery widget to see each device's battery, AirPods left, right and case, a bolt while charging and a red reading when it runs low!</li>
+            <li><strong>Hide The Line Before Running Apps:</strong> For a dock that looks like the macOS Dock, turn on Hide line between pinned and running apps in Settings › Dock › Apps. Separators you placed yourself stay!</li>
+        </ul>
+
+        <h3>⚡ Improvements</h3>
+        <ul>
+            <li><strong>Faster Widget Picker:</strong> The widget picker opens right away. In some languages, like Hungarian, it took 6 to 8 seconds. Settings search is quicker too!</li>
+            <li><strong>Smoother Hover Cards:</strong> Widget hover cards open without a hitch, the first one after launch too!</li>
+            <li><strong>Volume With One Player:</strong> The large Now Playing widget shows its volume slider even when only one app is playing!</li>
+            <li><strong>Second Copies Of An App:</strong> A second copy of a running app, like a second account of the same app, gets its own icon, just like in the macOS Dock!</li>
+            <li><strong>Bluetooth Battery Diagnostics:</strong> When a device shows a dash instead of its battery, Export Diagnostics now tells us what each battery source reported (no device names), so we can find out why!</li>
+            <li><strong>Dutch:</strong> Clearer Dutch wording for profiles, Hover Effect and profile exports!</li>
+        </ul>
+
+        <h3>🐞 Bug Fixes</h3>
+        <ul>
+            <li><strong>Reserve Dock Space With Several Displays:</strong> A full-screen app on one display no longer turns Reserve Dock Space off on your other displays, so windows there stay clear of the dock!</li>
+            <li><strong>Hide During Fullscreen:</strong> No more warning that it needs Accessibility. CoolDock detects full-screen apps without it!</li>
+            <li><strong>Music And Spotify Volume:</strong> App Volume no longer turns Music or Spotify up to 100%!</li>
+            <li><strong>Top Apps CPU:</strong> Top Apps now shows real CPU use. Before, busy apps showed far too little on Macs with Apple silicon!</li>
+            <li><strong>Subfolders Menu:</strong> Subfolders stays in a folder's right-click menu while the menu is open!</li>
+        </ul>
+
+        <h3>What's Next?</h3>
+        <p>We're always working on making CoolDock more powerful and intuitive! More features and improvements are on the way based on your feedback!</p>
+
+        <p style="margin-top: 20px;"><em>Thank you for being part of the CoolDock community! Your feedback drives every improvement we make.</em></p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/cooldock-updates/releases/download/v2.2.8/CoolDock.dmg" length="55372083" type="application/octet-stream" sparkle:edSignature="ARmkDX173XskQulcXqtkxSpr/5wT+7eIa2JHcN8sKuX4vShbxaq25XDvJL1jnkv4yhRdCV1PDGgQzSpzrn0nBA=="/>
+        </item>
+        <item>
             <title>2.2.8-beta.2</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Sun, 20 Dec 2026 21:54:28 +0200</pubDate>
