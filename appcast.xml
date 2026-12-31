@@ -3,6 +3,77 @@
     <channel>
         <title>CoolDock</title>
         <item>
+            <title>2.2.9-beta.3</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Thu, 31 Dec 2026 14:48:03 +0200</pubDate>
+            <sparkle:version>102</sparkle:version>
+            <sparkle:shortVersionString>2.2.9-beta.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/cooldock-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                <h2>CoolDock 2.2.9 Beta 3 - Due Today, Only When It Matters! ✅✨</h2>
+                <h3>🆕 New in Beta 3</h3>
+                <ul>
+                <li><strong>Compact Due Today:</strong> right-click the Due Today reminders widget and choose Size › Compact. It becomes as wide as one app icon and shows how many reminders are overdue or due today, in orange when one is overdue. A click does the same as before.</li>
+                <li><strong>Hide Due Today when nothing is due:</strong> right-click the widget and choose Visibility › Show when reminders are due. The widget leaves the dock when you’re done for the day and comes back when something is due. To get to it while it’s hidden, right-click the dock and open Hidden Widgets.</li>
+                <li><strong>More room below the dock:</strong> Distance from Bottom Edge now goes up to 100 pt instead of 64, so CoolDock can sit above another dock. You’ll find it in Settings › Layout.</li>
+                <li><strong>Much more Dutch:</strong> 232 more texts are translated, including Dock Effects, Quick Note, and the new Calendar and Reminders panels. Assign To and Dock Padding were translated in Beta 1. Custom Data is still mostly in English.</li>
+                </ul>
+                <h3>🧪 Please test in Beta 3</h3>
+                <ul>
+                <li><strong>Compact Due Today:</strong> compare the number with the Reminders app, and try it with overdue reminders and with only some of your lists.</li>
+                <li><strong>Hiding:</strong> check off your last due reminder, then add a new one for today. The widget should leave, and be back within about a minute.</li>
+                <li><strong>Distance from Bottom Edge:</strong> set it near 100 pt, then click your apps and widgets and open a panel. With Reveal at Screen Edge, check that the dock stays open while you move up to it.</li>
+                <li><strong>Dutch:</strong> look for texts that are cut off or still in English.</li>
+                </ul>
+                <h3>✨ New since 2.2.8</h3>
+                <ul>
+                <li><strong>Rearrange App Folders by dragging:</strong> open a folder and drag an app to a new spot. The others make room as you go. It works in the panel, without pressing Edit, and now in the Stack too.</li>
+                <li><strong>App Folder icon size:</strong> pick Automatic or one of five sizes, from Small to Largest, for each App Folder. You'll find Icon Size at the top of the open folder and in the folder's right-click menu.</li>
+                <li><strong>Reminders above the dock:</strong> click a new Reminders widget to add, check off, edit and delete reminders in a panel. Reminders widgets you already have keep opening the app; right-click › Click Action changes that.</li>
+                <li><strong>Calendar events above the dock:</strong> click a new calendar widget that shows events to see the coming week, and to add or change events. For widgets you already have, right-click › Click Action.</li>
+                <li><strong>Quick Note:</strong> the pencil on a new Notes widget opens a small panel. Type, press ⌘Return, and the note is in Apple Notes. For widgets you already have, right-click › Quick Note….</li>
+                <li><strong>Dock Effects:</strong> Edge Glow, Rain, Thunder, and Creatures with ants and spiders that walk along your dock. All off by default, in Settings › Appearance › Dock Effects.</li>
+                <li><strong>Exchange Rates widget:</strong> daily rates for up to three currency pairs, from the European Central Bank. Find it under Stocks.</li>
+                <li><strong>Social Page for Instagram and Facebook:</strong> two widgets that show a page's name and your picture for it, and open the page with a click. No account needed.</li>
+                <li><strong>Connect headphones from the dock:</strong> right-click the Bluetooth Battery widget to connect or disconnect headphones, headsets and speakers.</li>
+                <li><strong>Bluetooth Battery sizes:</strong> a new List size, and rings that can sit closer together.</li>
+                <li><strong>Folders as a list:</strong> right-click a folder and choose Open As › List to open it as a menu, just like in the macOS Dock.</li>
+                <li><strong>Custom Data:</strong> a Bar Chart layout, hiding the widget by its value, and showing it only when its value changes.</li>
+                <li><strong>Apps into App Folders:</strong> drop an app on an App Folder's icon or into its open panel to put it in.</li>
+                <li><strong>Your own app icons:</strong> CoolDock now shows custom icons you set in Finder's Get Info.</li>
+                <li><strong>Today widget:</strong> shows a third event when you have one.</li>
+                <li><strong>Emoji widget:</strong> follows the Frequently Used list of the macOS emoji picker, so your nine emoji may change once.</li>
+                </ul>
+                <h3>🔄 Changed since 2.2.8</h3>
+                <ul>
+                <li><strong>File Shelf panel:</strong> files now open with a double-click, so moving them around never opens one by accident.</li>
+                </ul>
+                <h3>🛠️ Fixed since 2.2.8</h3>
+                <ul>
+                <li><strong>Badges on macOS 27:</strong> app badges show again, also without the Accessibility permission.</li>
+                <li><strong>Folder panels:</strong> clicking a file did nothing for some of you on macOS 15. We changed how these panels handle clicks, so please tell us if it still happens.</li>
+                <li><strong>Screenshots panel:</strong> a click opens a screenshot once, not twice.</li>
+                <li><strong>Names and window previews:</strong> they no longer stop showing after the dock starts or stops scrolling.</li>
+                <li><strong>Duplicate Profile:</strong> the copy keeps every widget setting. Calendar, Reminders, Habit Tracker and others used to be reset.</li>
+                <li><strong>Open panels:</strong> they no longer take over your keyboard when the dock comes back from Mission Control or full screen.</li>
+                <li><strong>Shared layouts:</strong> an exported layout no longer shows your user name in file paths.</li>
+                </ul>
+                <h3>🧪 Still worth testing</h3>
+                <ul>
+                <li><strong>Reminders and events:</strong> add, edit and delete a few, repeating ones too, then check them in Apple's apps.</li>
+                <li><strong>Headphones:</strong> connect and disconnect them from the Bluetooth Battery widget.</li>
+                <li><strong>Folder and Applications panels:</strong> open files and apps with a click, especially on macOS 14 and 15.</li>
+                <li><strong>App Folders:</strong> drop apps onto the icon and into the open panel, drag them to a new spot, and try the smallest and largest Icon Size.</li>
+                </ul>
+                <p>📦 Also includes everything in 2.2.8.</p>
+
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/cooldock-updates/releases/download/v2.2.9-beta.3/CoolDock.dmg" length="57182485" type="application/octet-stream" sparkle:edSignature="bzajzEX++/B4GZ2TmykQ2AW6pLNhoJFNeuySw+Fex4fs5R6xAA+BvigMegyoIcdoOV1246legH2hxRCr6cKkBQ=="/>
+        </item>
+        <item>
             <title>2.2.9-beta.2</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Thu, 31 Dec 2026 12:58:18 +0200</pubDate>
