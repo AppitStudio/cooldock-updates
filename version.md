@@ -1,23 +1,30 @@
-VERSION: 2.2.8
+VERSION: 2.2.9
 DETAILS:
 
-new: Start And Show Desktop Widgets - Start opens a Start menu with your pinned apps, every app from A to Z with search, recent files, folders, Lock and Sleep. Show Desktop hides every app so you can see your desktop, and the next click brings them back. Find both in the widget picker's Apps section
-new: Icon Packs - In Settings › Appearance › App Icons, choose Import Icon Folder… and pick a folder of icons named after your apps. You review the matches before anything changes, and Reset All App Icons… brings the originals back
-new: Text Color - White names and widget text no longer get lost over light windows or a light wallpaper. Settings › Appearance › Text Color offers Automatic, White, Black or Custom
-new: Dock Padding - Set the space above and below your icons and widgets in Settings › Appearance › Dock Padding. Turn it down for a slimmer dock without smaller icons
-new: Assign To - Right-click a running app and choose Options › Assign To to open it on All Desktops, This Desktop or None, just like in the macOS Dock. It shows when your display has two or more desktops
-new: CoolDock In Full-Screen Apps - When CoolDock hides the macOS Dock, Settings › Layout › macOS Dock offers Use CoolDock in Full-Screen Apps. One click moves the hidden macOS Dock to the side and brings CoolDock up at the screen edge in full-screen apps
-new: Open With - Right-click a file in a folder Panel, a Stack, the File Shelf or Screenshots and choose Open With to pick the app, just like in Finder
-new: Bluetooth Battery Hover Card - With Show details on hover on, hover the Bluetooth Battery widget to see each device's battery, AirPods left, right and case, a bolt while charging and a red reading when it runs low
-new: Hide The Line Before Running Apps - For a dock that looks like the macOS Dock, turn on Hide line between pinned and running apps in Settings › Dock › Apps. Separators you placed yourself stay
-improved: Faster Widget Picker - The widget picker opens right away. In some languages, like Hungarian, it took 6 to 8 seconds. Settings search is quicker too
-improved: Smoother Hover Cards - Widget hover cards open without a hitch, the first one after launch too
-improved: Volume With One Player - The large Now Playing widget shows its volume slider even when only one app is playing
-improved: Second Copies Of An App - A second copy of a running app, like a second account of the same app, gets its own icon, just like in the macOS Dock
-improved: Bluetooth Battery Diagnostics - When a device shows a dash instead of its battery, Export Diagnostics now tells us what each battery source reported (no device names), so we can find out why
-improved: Dutch - Clearer Dutch wording for profiles, Hover Effect and profile exports
-bug fix: Reserve Dock Space With Several Displays - A full-screen app on one display no longer turns Reserve Dock Space off on your other displays, so windows there stay clear of the dock
-bug fix: Hide During Fullscreen - No more warning that it needs Accessibility. CoolDock detects full-screen apps without it
-bug fix: Music And Spotify Volume - App Volume no longer turns Music or Spotify up to 100%
-bug fix: Top Apps CPU - Top Apps now shows real CPU use. Before, busy apps showed far too little on Macs with Apple silicon
-bug fix: Subfolders Menu - Subfolders stays in a folder's right-click menu while the menu is open
+new: Reminders Above The Dock - Click a new Reminders widget to add, check off, edit and delete reminders in a panel. Reminders widgets you already have keep opening the app, and right-click › Click Action changes that
+new: Due Today At A Glance - Right-click the Due Today widget and choose Size › Compact to turn it into the Reminders icon with a red badge that counts what's overdue or due today. With Visibility › Show when reminders are due, it leaves the dock when you're done and comes back when something is due
+new: Calendar Events Above The Dock - Click a new calendar widget that shows events to see the coming week, and to add or change events. For widgets you already have, right-click › Click Action
+new: Quick Note - The pencil on a new Notes widget opens a small panel. Type, press ⌘Return, and the note is in Apple Notes. For widgets you already have, right-click › Quick Note…
+new: Dock Effects - Edge Glow, Rain, Thunder, and Creatures with ants and spiders that walk along your dock. They're off until you turn them on in Settings › Appearance › Dock Effects
+new: Rearrange App Folders - Open an App Folder and drag an app to a new spot, in the panel or in the Stack. The others make room as you go
+new: App Folder Icon Size - Pick Automatic or one of five sizes, from Small to Largest, for each App Folder. Find Icon Size at the top of the open folder or in its right-click menu
+new: Drop Apps Into App Folders - Drop an app on an App Folder's icon or into its open panel to put it in
+new: Folders As A List - Right-click a folder and choose Open As › List to open it as a menu, just like in the macOS Dock
+new: Exchange Rates Widget - Daily rates for up to three currency pairs, from the European Central Bank. Find it under Stocks in the widget picker
+new: Instagram And Facebook Widgets - Show a page's name with your own picture for it, and open the page with a click. No account needed
+new: Connect Headphones From The Dock - Right-click the Bluetooth Battery widget to connect or disconnect headphones, headsets and speakers
+new: Custom Data - A Bar Chart layout, hiding the widget by its value, and showing it only when its value changes
+improved: Your Own App Icons - CoolDock now shows the custom icons you set in Finder's Get Info
+improved: More Room Below The Dock - Distance from Bottom Edge in Settings › Layout now goes up to 100 pt, so CoolDock can sit above another dock
+improved: Bluetooth Battery Sizes - A new List size, and rings that can sit closer together
+improved: File Shelf Panel - Files now open with a double-click, so moving them around never opens one by accident
+improved: Today Widget - Shows a third event when you have one
+improved: Emoji Widget - Follows the Frequently Used list of the macOS emoji picker, so your nine emoji may change once
+improved: Dutch - More than 230 texts that were still in English are now in Dutch
+bug fix: Badges On macOS 27 - App badges show again, also without the Accessibility permission
+bug fix: Folder Panels - For some of you on macOS 15, clicking a file in a folder panel did nothing. We changed how these panels handle clicks, so please tell us if it still happens
+bug fix: Screenshots Panel - A click opens a screenshot once, not twice
+bug fix: Names And Window Previews - They no longer stop showing after the dock starts or stops scrolling
+bug fix: Duplicate Profile - The copy keeps every widget setting. Calendar, Reminders, Habit Tracker and others used to be reset
+bug fix: Open Panels - They no longer take over your keyboard when the dock comes back from Mission Control or full screen
+bug fix: Shared Layouts - An exported layout no longer shows your user name in file paths
